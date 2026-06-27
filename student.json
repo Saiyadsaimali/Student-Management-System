@@ -1,0 +1,20 @@
+[
+    {
+        "id": "1",
+        "name": "Nobita",
+        "course": "Data Science",
+        "mobile": "3632688926"
+    },
+    {
+        "id": "3",
+        "name": "raj",
+        "course": "wed devlopment",
+        "mobile": "9866457646"
+    },
+    {
+        "id": "101",
+        "name": "saim",
+        "course": "data science",
+        "mobile": "987654321"
+    }
+]
